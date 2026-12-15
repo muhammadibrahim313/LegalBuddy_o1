@@ -2,3 +2,4 @@
 .streamlit
 app/.env
 app/__pycache__
+app/.streamlit/secrets.toml

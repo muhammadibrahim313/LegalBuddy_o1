@@ -1,24 +1,15 @@
 <div align="center">
 
-![LegalBuddy Logo](https://your-animated-logo-url.com/legalbuddy-logo.gif)
+<img src="logo.jpg" alt="LegalBuddy logo" width="160"/>
 
 # 🤖💼 LegalBuddy
 
-<h3>
-  <span style="background: linear-gradient(45deg, #FF6B6B, #4ECDC4, #45B7D1, #FDCB6E);
-               -webkit-background-clip: text;
-               -webkit-text-fill-color: transparent;
-               font-size: 1.5em;
-               font-weight: bold;">
-    AI-Powered Companion for Liability Analysis and Legal Document Insights
-  </span>
-</h3>
+<h3>AI-Powered Companion for Liability Analysis and Legal Document Insights</h3>
 
-[![Stars](https://img.shields.io/github/stars/your-username/legalbuddy?style=for-the-badge&logo=starship&color=yellow&logoColor=white)](https://github.com/your-username/legalbuddy/stargazers)
-[![Forks](https://img.shields.io/github/forks/your-username/legalbuddy?style=for-the-badge&logo=git&color=blue&logoColor=white)](https://github.com/your-username/legalbuddy/network/members)
-[![PRs](https://img.shields.io/github/issues-pr/your-username/legalbuddy?style=for-the-badge&logo=github&color=green&logoColor=white)](https://github.com/your-username/legalbuddy/pulls)
-[![Issues](https://img.shields.io/github/issues/your-username/legalbuddy?style=for-the-badge&logo=codeigniter&color=red&logoColor=white)](https://github.com/your-username/legalbuddy/issues)
-[![License](https://img.shields.io/github/license/your-username/legalbuddy?style=for-the-badge&logo=molecule&color=purple&logoColor=white)](https://github.com/your-username/legalbuddy/blob/master/LICENSE)
+[![Stars](https://img.shields.io/github/stars/muhammadibrahim313/LegalBuddy_o1?style=for-the-badge&logo=starship&color=yellow&logoColor=white)](https://github.com/muhammadibrahim313/LegalBuddy_o1/stargazers)
+[![Forks](https://img.shields.io/github/forks/muhammadibrahim313/LegalBuddy_o1?style=for-the-badge&logo=git&color=blue&logoColor=white)](https://github.com/muhammadibrahim313/LegalBuddy_o1/network/members)
+[![PRs](https://img.shields.io/github/issues-pr/muhammadibrahim313/LegalBuddy_o1?style=for-the-badge&logo=github&color=green&logoColor=white)](https://github.com/muhammadibrahim313/LegalBuddy_o1/pulls)
+[![Issues](https://img.shields.io/github/issues/muhammadibrahim313/LegalBuddy_o1?style=for-the-badge&logo=codeigniter&color=red&logoColor=white)](https://github.com/muhammadibrahim313/LegalBuddy_o1/issues)
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2ED573&center=true&vCenter=true&width=435&lines=Empowering+Attorneys+with+AI;Automating+Legal+Document+Review;Real-Time+Case+Analysis+%26+Reporting" alt="Typing SVG" />
@@ -31,7 +22,7 @@
 ## 🚀 About LegalBuddy
 
 <p align="center">
-  <img src="https://github.com/muhammadibrahim313/LegalBuddy_o1/blob/case-analysis-01/background.jpg" alt="LegalBuddy Overview" width="80%"/>
+  <img src="background.jpg" alt="LegalBuddy Overview" width="80%"/>
 </p>
 
 LegalBuddy is an AI-powered legal assistant designed to revolutionize document review and analysis for attorneys. By leveraging cutting-edge AI technology, we're streamlining legal workflows, allowing legal professionals to focus on strategic decision-making and client advocacy.
@@ -41,7 +32,7 @@ LegalBuddy is an AI-powered legal assistant designed to revolutionize document r
 - **Inconsistent Analysis**: Traditional review processes lead to scalability issues and inconsistent litigation analysis.
 
 ### Our Innovative Solution
-- **OpenAI's <span style="color: #FF6B6B; font-weight: bold;">O1 LLM</span>**: Generates comprehensive liability and case analysis.
+- **OpenAI's o1 LLM**: Generates comprehensive liability and case analysis.
 - **Frontend**: Attorneys upload legal documents for seamless processing.
 - **Upstage OCR & LLAMA**: Extracts and summarizes text from documents with state-of-the-art accuracy.
 - **LlamaIndex & MongoDB**: Indexes U.S. case law and matches relevant precedent cases.
@@ -51,12 +42,8 @@ LegalBuddy is an AI-powered legal assistant designed to revolutionize document r
 
 ## 🌟 Key Features
 
-<div align="center">
-  <img src="https://your-image-url.com/legalbuddy-features.gif" alt="LegalBuddy Features" width="90%"/>
-</div>
-
 - 🤖 **Deep Legal Insights**
-  - Leverages OpenAI's <span style="color: #FF6B6B; font-weight: bold;">O1 LLM</span> to generate in-depth liability and case analysis.
+  - Leverages OpenAI's **o1 LLM** to generate in-depth liability and case analysis.
     
 - 🧠 **AI-Powered Document Analysis**
   - Utilizes Upstage OCR & LLAMA to extract and summarize text from legal documents.
@@ -74,11 +61,7 @@ LegalBuddy is an AI-powered legal assistant designed to revolutionize document r
 
 ## 💻 Technology Stack
 
-<p align="center">
-  <img src="https://your-image-url.com/tech-stack.png" alt="Technology Stack" width="70%"/>
-</p>
-
-- 🚀 **OpenAI's <span style="color: #FF6B6B; font-weight: bold;">O1 LLM</span>**: State-of-the-art language model for in-depth legal analysis
+- 🚀 **OpenAI's o1 LLM**: State-of-the-art language model for in-depth legal analysis
 - 🖼️ **Upstage Document OCR**: Advanced Optical Character Recognition for legal documents
 - 🧠 **LLAMA 3.1**: Cutting-edge AI model for text summarization
 - 🗄️ **LlamaIndex & MongoDB**: Efficient indexing of legal precedents and scalable data storage
@@ -88,20 +71,25 @@ LegalBuddy is an AI-powered legal assistant designed to revolutionize document r
 
 ## 🚀 Quick Start Guide
 
-<p align="center">
-  <img src="https://your-image-url.com/quickstart.gif" alt="Quick Start" width="60%"/>
-</p>
-
-
 ```bash
 # Clone LegalBuddy
-git clone [https://github.com/muhammadibrahim313/legalbuddy.git]
-
-# Enter the project directory
-cd app
+git clone https://github.com/muhammadibrahim313/LegalBuddy_o1.git
+cd LegalBuddy_o1/app
 
 # Install dependencies
 pip install -r requirements.txt
+
+# Add your keys (never commit these files)
+echo 'UPSTAGE_API_KEY="your-upstage-key"' > .env
+cat > .streamlit/secrets.toml <<'TOML'
+OPENAI_API_KEY = "your-openai-key"
+OPENAI_API_BASE = "your-openai-base-url"
+OPENAI_MODEL = "your-openai-model"
+CEREBRAS_API_KEY = "your-cerebras-key"
+CEREBRAS_API_BASE = "your-cerebras-base-url"
+CEREBRAS_MODEL = "your-cerebras-model"
+MONGODB_URI = "your-mongodb-uri"
+TOML
 
 # Launch LegalBuddy
 streamlit run landing.py
@@ -190,7 +178,7 @@ LegalBuddy is open-source software licensed under the MIT license.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-ibrahim-qasmi-9876a1297/)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/LegalBuddyAI)
 
-<sub>Built with "❤️" by the LegalBuddy Team</sub>
+<sub>Built with ❤️ by the LegalBuddy Team</sub>
 
 </div>
 
